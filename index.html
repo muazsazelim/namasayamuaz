@@ -3,187 +3,922 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mu'az Sazelim</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Mu'az Sazelim :: Official Homepage</title>
+    <meta name="description" content="Mu'az Sazelim - Executive, Insight &amp; Operation at MCMC. Bangi, Selangor.">
     <style>
+        /* ==========================================================
+           Mu'az Sazelim :: Official Homepage
+           Style: Corporate Web, circa 2002
+           ========================================================== */
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
 
-        html {
-            min-height: 100%;
-        }
-
         body {
-            min-height: 100vh;
-            min-height: 100svh;
-            font-family: 'Cormorant Garamond', 'Hoefler Text', Garamond, Georgia, serif;
-            background: #f6f1e4;
-            color: #17140f;
+            font-family: Verdana, Tahoma, Geneva, Arial, sans-serif;
+            font-size: 12px;
+            line-height: 1.5;
+            color: #222222;
+            background: #c9d3de;
+            background-image: linear-gradient(#ffffff 1px, transparent 1px), linear-gradient(90deg, #ffffff 1px, transparent 1px);
+            background-size: 4px 4px;
+            padding: 16px 8px;
         }
 
         a {
-            color: inherit;
-            text-decoration: none;
+            color: #003399;
+            text-decoration: underline;
+        }
+
+        a:visited {
+            color: #663399;
         }
 
         a:hover {
-            text-decoration: underline;
-            text-underline-offset: 0.16em;
+            color: #cc6600;
         }
 
         a:focus-visible {
-            outline: 2px solid #17140f;
-            outline-offset: 4px;
+            outline: 1px dotted #000000;
+            outline-offset: 1px;
         }
 
-        .page {
-            width: 100%;
-            min-height: 100vh;
-            min-height: 100svh;
-            display: grid;
-            grid-template-rows: auto 1fr auto;
-            padding: clamp(2rem, 6vw, 5.5rem);
+        /* ---------- Outer frame ---------- */
+
+        .wrapper {
+            max-width: 780px;
+            margin: 0 auto;
+            background: #ffffff;
+            border: 1px solid #6b7b8c;
+            box-shadow: 3px 3px 0 #8797a8;
         }
 
-        .top {
-            display: grid;
-            grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
-            gap: 2rem;
-            align-items: start;
+        /* ---------- Utility strip ---------- */
+
+        .utility {
+            background: #002855;
+            color: #b8c7d9;
+            font-size: 10px;
+            padding: 3px 10px;
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
         }
 
-        .top-right {
-            justify-self: end;
-            text-align: left;
+        .utility a,
+        .utility a:visited {
+            color: #ffffff;
+            text-decoration: none;
         }
 
-        .phone,
-        .university {
-            font-size: clamp(1.35rem, 3.2vw, 2.2rem);
-            line-height: 1;
+        .utility a:hover {
+            text-decoration: underline;
+            color: #ffcc66;
         }
 
-        .degree {
+        /* ---------- Header / masthead ---------- */
+
+        .masthead {
+            background: linear-gradient(to bottom, #2d5f93 0%, #1b4a7a 55%, #123a63 100%);
+            border-top: 1px solid #4f7fb3;
+            border-bottom: 3px solid #ff9900;
+            padding: 16px 14px 14px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .portrait {
+            flex: 0 0 auto;
             display: block;
-            margin-top: 0.45rem;
-            font-size: clamp(0.92rem, 1.5vw, 1.2rem);
-            line-height: 1.2;
+            width: 64px;
+            height: 64px;
+            background: #ffffff;
+            border: 2px solid #ffffff;
+            outline: 1px solid #0c2a4a;
+            box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.35);
         }
 
-        .intro {
-            align-self: center;
-            justify-self: center;
-            text-align: center;
-            transform: translateY(5vh);
-        }
-
-        h1 {
-            font-family: 'Cormorant Garamond', 'Hoefler Text', Garamond, Georgia, serif;
-            font-size: clamp(3rem, 7.5vw, 5.5rem);
-            font-weight: 400;
-            line-height: 0.95;
-            letter-spacing: 0.02em;
-        }
-
-        h1 .name-cap {
-            text-transform: uppercase;
-        }
-
-        h1 .name-small {
-            font-size: 0.72em;
-            text-transform: uppercase;
-            letter-spacing: 0.04em;
-            vertical-align: baseline;
-        }
-
-        .email {
-            display: inline-block;
-            margin-top: 0.75rem;
-            font-size: clamp(1.05rem, 2.3vw, 1.65rem);
+        .masthead h1 {
+            font-family: Georgia, "Times New Roman", Times, serif;
+            font-size: 28px;
+            font-weight: normal;
+            color: #ffffff;
+            letter-spacing: 1px;
             line-height: 1.1;
+            text-shadow: 1px 1px 1px #0a1f36;
         }
 
-        .bottom {
-            justify-self: center;
-            max-width: 100%;
+        .masthead .tagline {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            color: #cfe0f2;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 4px;
+        }
+
+        /* ---------- Main navigation ---------- */
+
+        .nav {
+            background: linear-gradient(to bottom, #f4f4f4 0%, #dcdcdc 100%);
+            border-bottom: 1px solid #9a9a9a;
+            padding: 4px 6px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3px;
+        }
+
+        .nav a,
+        .nav a:visited {
+            display: inline-block;
+            font-family: Tahoma, Verdana, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            color: #1b4a7a;
+            text-decoration: none;
+            padding: 3px 12px;
+            background: linear-gradient(to bottom, #ffffff 0%, #e6e6e6 100%);
+            border: 1px solid;
+            border-color: #ffffff #8a8a8a #8a8a8a #ffffff;
+        }
+
+        .nav a:hover {
+            background: linear-gradient(to bottom, #fff7e0 0%, #ffe2a8 100%);
+            color: #7a3d00;
+        }
+
+        .nav a:active {
+            border-color: #8a8a8a #ffffff #ffffff #8a8a8a;
+        }
+
+        .nav a.current {
+            background: #1b4a7a;
+            color: #ffffff;
+            border-color: #0c2a4a #4f7fb3 #4f7fb3 #0c2a4a;
+        }
+
+        /* ---------- Breadcrumb ---------- */
+
+        .breadcrumb {
+            font-size: 10px;
+            color: #555555;
+            background: #f2f5f9;
+            border-bottom: 1px dotted #b0bccb;
+            padding: 4px 10px;
+        }
+
+        .breadcrumb strong {
+            color: #222222;
+        }
+
+        /* ---------- Two-column body ---------- */
+
+        .columns {
+            display: flex;
+            align-items: stretch;
+        }
+
+        .sidebar {
+            flex: 0 0 190px;
+            background: #eef2f7;
+            border-right: 1px solid #b0bccb;
+            padding: 10px 8px 14px;
+        }
+
+        .content {
+            flex: 1 1 auto;
+            min-width: 0;
+            padding: 12px 16px 18px;
+        }
+
+        /* ---------- Sidebar boxes ---------- */
+
+        .side-box {
+            background: #ffffff;
+            border: 1px solid #8fa3ba;
+            margin-bottom: 10px;
+        }
+
+        .side-box h3 {
+            font-family: Tahoma, Verdana, sans-serif;
+            font-size: 11px;
+            color: #ffffff;
+            background: linear-gradient(to bottom, #4f7fb3 0%, #2d5f93 100%);
+            padding: 3px 6px;
+            letter-spacing: 0.5px;
+        }
+
+        .side-box ul {
+            list-style: none;
+            padding: 6px 6px 4px;
+        }
+
+        .side-box li {
+            font-size: 11px;
+            padding: 2px 0 2px 12px;
+            position: relative;
+            border-bottom: 1px dotted #d3dbe5;
+        }
+
+        .side-box li:last-child {
+            border-bottom: 0;
+        }
+
+        .side-box li::before {
+            content: "\00BB";
+            position: absolute;
+            left: 1px;
+            color: #ff9900;
+            font-weight: bold;
+        }
+
+        .side-box p {
+            font-size: 11px;
+            padding: 6px;
+            word-break: break-word;
+        }
+
+        .side-box .label {
+            display: block;
+            font-weight: bold;
+            color: #1b4a7a;
+            font-size: 10px;
+            text-transform: uppercase;
+        }
+
+        .badge {
             text-align: center;
-            font-size: clamp(1rem, 1.9vw, 1.45rem);
-            line-height: 1.45;
+            font-family: Tahoma, Verdana, sans-serif;
+            font-size: 9px;
+            color: #555555;
+            border: 1px solid #b0bccb;
+            background: #ffffff;
+            padding: 6px 4px;
+            line-height: 1.6;
         }
 
-        .bottom span,
-        .bottom a {
-            display: inline;
+        .badge .pill {
+            display: inline-block;
+            background: #1b4a7a;
+            color: #ffffff;
+            font-weight: bold;
+            padding: 0 4px;
+            border: 1px solid #0c2a4a;
+            margin: 2px 0;
+        }
+
+        .badge .pill + .pill {
+            background: #ff9900;
+            border-color: #cc6600;
+        }
+
+        /* ---------- Content ---------- */
+
+        .welcome {
+            border: 1px solid #e0c48a;
+            background: #fffbe9;
+            padding: 8px 10px;
+            margin-bottom: 14px;
+        }
+
+        .welcome h2 {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 18px;
+            font-weight: normal;
+            color: #1b4a7a;
+            margin-bottom: 4px;
+        }
+
+        .welcome p {
+            font-size: 12px;
+        }
+
+        .panel {
+            border: 1px solid #8fa3ba;
+            margin-bottom: 14px;
+            scroll-margin-top: 10px;
+        }
+
+        .panel-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: linear-gradient(to bottom, #e9eff6 0%, #cdd9e7 100%);
+            border-bottom: 1px solid #8fa3ba;
+            padding: 3px 8px;
+        }
+
+        .panel-title h2 {
+            font-family: Tahoma, Verdana, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            color: #1b4a7a;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .panel-title h2::before {
+            content: "";
+            display: inline-block;
+            width: 7px;
+            height: 7px;
+            background: #ff9900;
+            border: 1px solid #cc6600;
+            margin-right: 7px;
+            vertical-align: 1px;
+        }
+
+        .panel-title a {
+            font-size: 10px;
+        }
+
+        .panel-body {
+            padding: 8px 10px 10px;
+        }
+
+        /* ---------- Data tables ---------- */
+
+        table.data {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11px;
+            border: 1px solid #b0bccb;
+        }
+
+        table.data th {
+            text-align: left;
+            background: #1b4a7a;
+            color: #ffffff;
+            font-family: Tahoma, Verdana, sans-serif;
+            font-weight: bold;
+            padding: 3px 6px;
+            border: 1px solid #0c2a4a;
+        }
+
+        table.data td {
+            padding: 4px 6px;
+            border: 1px solid #c8d2de;
+            vertical-align: top;
+        }
+
+        table.data tr:nth-child(even) td {
+            background: #f2f5f9;
+        }
+
+        table.data td.key {
+            width: 32%;
+            font-weight: bold;
+            color: #1b4a7a;
+            background: #eef2f7;
+        }
+
+        table.data td.period {
             white-space: nowrap;
         }
 
-        .bottom a {
-            font-weight: 700;
+        .status {
+            display: inline-block;
+            font-size: 9px;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 0 4px;
+            border: 1px solid;
         }
 
-        .bottom span + span::before,
-        .bottom a::before {
-            content: "|";
-            padding: 0 0.45em;
+        .status.current {
+            color: #1f6b1f;
+            background: #e3f5dc;
+            border-color: #6fae5f;
         }
 
-        @media (max-width: 760px) {
-            .page {
-                padding: 1.5rem;
-                gap: 2rem;
+        .status.previous {
+            color: #555555;
+            background: #eeeeee;
+            border-color: #a0a0a0;
+        }
+
+        /* ---------- Buttons ---------- */
+
+        .buttons {
+            margin-top: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .btn,
+        .btn:visited {
+            display: inline-block;
+            font-family: Tahoma, Verdana, sans-serif;
+            font-size: 11px;
+            font-weight: bold;
+            color: #000000;
+            text-decoration: none;
+            padding: 3px 12px;
+            background: #e4e1da;
+            border: 2px solid;
+            border-color: #ffffff #6e6e6e #6e6e6e #ffffff;
+            box-shadow: 1px 1px 0 #000000;
+        }
+
+        .btn:hover {
+            background: #ece9e2;
+            color: #000000;
+        }
+
+        .btn:active {
+            border-color: #6e6e6e #ffffff #ffffff #6e6e6e;
+            box-shadow: none;
+            transform: translate(1px, 1px);
+        }
+
+        /* ---------- Footer ---------- */
+
+        .footer {
+            background: #e4e4e4;
+            border-top: 3px solid #1b4a7a;
+            text-align: center;
+            font-size: 10px;
+            color: #555555;
+            padding: 8px 10px 10px;
+            line-height: 1.7;
+        }
+
+        .footer .links a {
+            margin: 0 3px;
+        }
+
+        .footer hr {
+            border: 0;
+            border-top: 1px solid #c0c0c0;
+            margin: 5px auto;
+            width: 60%;
+        }
+
+        .footer .fine {
+            font-size: 9px;
+            color: #777777;
+        }
+
+        /* ---------- Small screens (a concession to the future) ---------- */
+
+        html {
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 0;
+                font-size: 14px;
+                background: #ffffff;
             }
 
-            .top {
-                grid-template-columns: 1fr;
-                gap: 1rem;
+            .wrapper {
+                border: 0;
+                box-shadow: none;
             }
 
-            .top-right {
-                justify-self: start;
+            .hide-mobile {
+                display: none !important;
             }
 
-            .intro {
-                transform: none;
+            /* Utility strip: just the links, centred */
+            .utility {
+                justify-content: center;
+                font-size: 12px;
+                padding: 6px 10px;
             }
 
-            h1 {
-                font-size: clamp(2.1rem, 11vw, 3rem);
+            .utility a {
+                padding: 4px 6px;
             }
 
-            .bottom span,
-            .bottom a {
-                white-space: normal;
+            /* Masthead */
+            .masthead {
+                padding: 14px 12px 12px;
+                gap: 12px;
+            }
+
+            .masthead h1 {
+                font-size: 24px;
+            }
+
+            .portrait {
+                width: 52px;
+                height: 52px;
+            }
+
+            .masthead .tagline {
+                font-size: 10px;
+                letter-spacing: 1px;
+            }
+
+            /* Nav: sticky, big tab buttons that wrap to fit */
+            .nav {
+                position: sticky;
+                top: 0;
+                z-index: 10;
+                flex-wrap: wrap;
+                padding: 6px;
+                gap: 4px;
+                box-shadow: 0 2px 3px rgba(0, 0, 0, 0.15);
+            }
+
+            .nav a,
+            .nav a:visited {
+                flex: 1 1 auto;
+                text-align: center;
+                font-size: 13px;
+                padding: 9px 10px;
+            }
+
+            .panel {
+                scroll-margin-top: 100px;
+            }
+
+            .breadcrumb {
+                font-size: 11px;
+                padding: 6px 12px;
+            }
+
+            /* Single column */
+            .columns {
+                flex-direction: column;
+            }
+
+            .content {
+                padding: 12px 10px 16px;
+            }
+
+            .sidebar {
+                order: 2;
+                flex-basis: auto;
+                border-right: 0;
+                border-top: 1px solid #b0bccb;
+                padding: 10px;
+            }
+
+            .badge {
+                font-size: 11px;
+            }
+
+            .welcome h2 {
+                font-size: 20px;
+            }
+
+            .welcome p {
+                font-size: 14px;
+            }
+
+            .panel-title {
+                padding: 6px 10px;
+            }
+
+            .panel-title h2 {
+                font-size: 13px;
+            }
+
+            .panel-title a {
+                font-size: 12px;
+                padding: 4px 0 4px 8px;
+            }
+
+            .panel-body {
+                padding: 10px;
+            }
+
+            /* Tables */
+            table.data {
+                font-size: 14px;
+            }
+
+            table.data td {
+                padding: 8px;
+                word-break: break-word;
+            }
+
+            table.data td.key {
+                width: 36%;
+            }
+
+            /* 3-column tables become stacked cards */
+            table.data.stack,
+            table.data.stack tbody,
+            table.data.stack tr,
+            table.data.stack td {
+                display: block;
+                width: 100%;
+            }
+
+            table.data.stack {
+                border: 0;
+            }
+
+            table.data.stack thead {
+                display: none;
+            }
+
+            table.data.stack tr {
+                border: 1px solid #8fa3ba;
+                margin-bottom: 8px;
+            }
+
+            table.data.stack tr:last-child {
+                margin-bottom: 0;
+            }
+
+            table.data.stack tr:nth-child(even) td {
+                background: transparent;
+            }
+
+            table.data.stack td {
+                border: 0;
+                border-bottom: 1px dotted #c8d2de;
+                display: flex;
+                gap: 10px;
+                padding: 7px 8px;
+            }
+
+            table.data.stack td:last-child {
+                border-bottom: 0;
+            }
+
+            table.data.stack td::before {
+                content: attr(data-label);
+                flex: 0 0 38%;
+                font-size: 11px;
+                font-weight: bold;
+                text-transform: uppercase;
+                color: #1b4a7a;
+                padding-top: 2px;
+            }
+
+            table.data.stack tr td:first-child {
+                background: #1b4a7a;
+                color: #ffffff;
+                font-weight: bold;
+            }
+
+            table.data.stack td:first-child::before {
+                color: #cfe0f2;
+            }
+
+            .status {
+                font-size: 11px;
+                padding: 1px 6px;
+            }
+
+            /* Buttons: full-width, thumb-sized */
+            .buttons {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .btn,
+            .btn:visited {
+                display: block;
+                text-align: center;
+                font-size: 14px;
+                padding: 11px 12px;
+            }
+
+            /* Footer */
+            .footer {
+                font-size: 12px;
+                padding: 12px 10px 16px;
+            }
+
+            .footer .links a {
+                display: inline-block;
+                padding: 4px 2px;
+            }
+
+            .footer .fine {
+                font-size: 11px;
             }
         }
     </style>
 </head>
 <body>
-    <main class="page" aria-label="Mu'az Sazelim profile">
-        <header class="top">
-            <a class="phone" href="https://wa.me/601123239058" aria-label="Message Mu'az Sazelim on WhatsApp">+60 1123239058</a>
+    <div class="wrapper" id="top">
 
-            <div class="top-right">
-                <p class="university">University of Sheffield, UK</p>
-                <p class="degree">Computer Science | 2nd Class Upper</p>
+        <div class="utility">
+            <span class="hide-mobile">Welcome, visitor</span>
+            <span>
+                <a href="#top">Home</a> |
+                <a href="#contact">Contact</a> |
+                <a href="https://www.linkedin.com/in/muazsazelim" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+            </span>
+        </div>
+
+        <header class="masthead">
+            <img class="portrait" src="images/portrait.png" width="64" height="64" alt="Illustrated portrait of Mu'az Sazelim">
+            <div>
+                <h1>Mu'az Sazelim</h1>
+                <p class="tagline">Founder, Makan Budak Studios</p>
             </div>
         </header>
 
-        <section class="intro" aria-labelledby="name">
-            <h1 id="name"><span class="name-cap">M</span><span class="name-small">U'AZ</span> <span class="name-cap">S</span><span class="name-small">AZELIM</span></h1>
-            <a class="email" href="mailto:muazsazelim019@gmail.com">muazsazelim019@gmail.com</a>
-        </section>
+        <nav class="nav" aria-label="Main navigation">
+            <a class="current" href="#top">Home</a>
+            <a href="#profile">Profile</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
 
-        <footer class="bottom">
-            <span>Bangi, Selangor</span>
-            <span>Software Engineer at TM Research &amp; Development</span>
-            <span>Prev at Lestari Alam Sekitar</span>
-            <a href="https://www.linkedin.com/in/muazsazelim" rel="noopener noreferrer" target="_blank">LinkedIn</a>
+        <div class="breadcrumb">You are here: <strong>Home</strong> &rsaquo; Profile</div>
+
+        <div class="columns">
+
+            <aside class="sidebar">
+                <div class="side-box hide-mobile">
+                    <h3>QUICK LINKS</h3>
+                    <ul>
+                        <li><a href="#profile">Profile</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#education">Education</a></li>
+                        <li><a href="#contact">Contact Information</a></li>
+                    </ul>
+                </div>
+
+                <div class="side-box hide-mobile">
+                    <h3>CONTACT INFO</h3>
+                    <p>
+                        <span class="label">E-mail</span>
+                        <a href="mailto:muazsazelim019@gmail.com">muazsazelim019@gmail.com</a>
+                    </p>
+                    <p>
+                        <span class="label">Phone / WhatsApp</span>
+                        <a href="https://wa.me/601123239058" aria-label="Message Mu'az Sazelim on WhatsApp">+60 1123239058</a>
+                    </p>
+                    <p>
+                        <span class="label">Location</span>
+                        Bangi, Selangor
+                    </p>
+                </div>
+
+                <div class="badge">
+                    <span class="pill">HTML</span> <span class="pill">VALID</span><br>
+                    Best viewed at 1024&times;768<br>
+                    Last updated: December 2026
+                </div>
+            </aside>
+
+            <main class="content">
+
+                <div class="welcome">
+                    <h2>Welcome to my homepage!</h2>
+                    <p>
+                        Thank you for visiting. I am <strong>Mu'az Sazelim</strong>, an Executive in Insight &amp; Operation at
+                        <strong>MCMC</strong> and the Founder of <strong>Makan Budak Studios</strong>, based in Bangi, Selangor.
+                        Please use the navigation above to find out more, or <a href="#contact">get in touch</a>.
+                    </p>
+                </div>
+
+                <section class="panel" id="profile" aria-labelledby="profile-title">
+                    <div class="panel-title">
+                        <h2 id="profile-title">Profile</h2>
+                        <a href="#top">^ Top</a>
+                    </div>
+                    <div class="panel-body">
+                        <table class="data">
+                            <tr>
+                                <td class="key">Name</td>
+                                <td>Mu'az Sazelim</td>
+                            </tr>
+                            <tr>
+                                <td class="key">Current Position</td>
+                                <td>Executive, Insight &amp; Operation at MCMC</td>
+                            </tr>
+                            <tr>
+                                <td class="key">Location</td>
+                                <td>Bangi, Selangor</td>
+                            </tr>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel" id="experience" aria-labelledby="experience-title">
+                    <div class="panel-title">
+                        <h2 id="experience-title">Experience</h2>
+                        <a href="#top">^ Top</a>
+                    </div>
+                    <div class="panel-body">
+                        <table class="data stack">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Organisation</th>
+                                    <th scope="col">Position</th>
+                                    <th scope="col">Period</th>
+                                    <th scope="col">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td data-label="Organisation">MCMC</td>
+                                    <td data-label="Position">Executive, Insight &amp; Operation</td>
+                                    <td data-label="Period" class="period">Dec 2026 &ndash; Present</td>
+                                    <td data-label="Status"><span class="status current">Current</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Organisation">Makan Budak Studios</td>
+                                    <td data-label="Position">Founder</td>
+                                    <td data-label="Period" class="period">Nov 2026 &ndash; Present</td>
+                                    <td data-label="Status"><span class="status current">Current</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Organisation">TM Research &amp; Development</td>
+                                    <td data-label="Position">Software Engineer</td>
+                                    <td data-label="Period" class="period">Dec 2025 &ndash; Nov 2026</td>
+                                    <td data-label="Status"><span class="status previous">Previous</span></td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Organisation">Lestari Alam Sekitar</td>
+                                    <td data-label="Position">Software Engineer</td>
+                                    <td data-label="Period" class="period">Jul 2025 &ndash; Nov 2025</td>
+                                    <td data-label="Status"><span class="status previous">Previous</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel" id="education" aria-labelledby="education-title">
+                    <div class="panel-title">
+                        <h2 id="education-title">Education</h2>
+                        <a href="#top">^ Top</a>
+                    </div>
+                    <div class="panel-body">
+                        <table class="data stack">
+                            <thead>
+                                <tr>
+                                    <th scope="col">Institution</th>
+                                    <th scope="col">Programme</th>
+                                    <th scope="col">Classification</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td data-label="Institution">University of Sheffield, UK</td>
+                                    <td data-label="Programme">Computer Science</td>
+                                    <td data-label="Classification">2nd Class Upper</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel" id="contact" aria-labelledby="contact-title">
+                    <div class="panel-title">
+                        <h2 id="contact-title">Contact Us</h2>
+                        <a href="#top">^ Top</a>
+                    </div>
+                    <div class="panel-body">
+                        <table class="data">
+                            <tr>
+                                <td class="key">E-mail</td>
+                                <td><a href="mailto:muazsazelim019@gmail.com">muazsazelim019@gmail.com</a></td>
+                            </tr>
+                            <tr>
+                                <td class="key">Phone</td>
+                                <td><a href="https://wa.me/601123239058" aria-label="Message Mu'az Sazelim on WhatsApp">+60 1123239058</a> (WhatsApp)</td>
+                            </tr>
+                            <tr>
+                                <td class="key">LinkedIn</td>
+                                <td><a href="https://www.linkedin.com/in/muazsazelim" rel="noopener noreferrer" target="_blank">linkedin.com/in/muazsazelim</a></td>
+                            </tr>
+                        </table>
+                        <div class="buttons">
+                            <a class="btn" href="mailto:muazsazelim019@gmail.com">Send E-mail &raquo;</a>
+                            <a class="btn" href="https://wa.me/601123239058">WhatsApp &raquo;</a>
+                            <a class="btn" href="https://www.linkedin.com/in/muazsazelim" rel="noopener noreferrer" target="_blank">View LinkedIn &raquo;</a>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <footer class="footer">
+            <div class="links">
+                <a href="#top">Home</a> |
+                <a href="#profile">Profile</a> |
+                <a href="#experience">Experience</a> |
+                <a href="#education">Education</a> |
+                <a href="#contact">Contact Us</a>
+            </div>
+            <hr>
+            <div>Copyright &copy; 2026 Mu'az Sazelim. All rights reserved.</div>
+            <div class="fine">This site is best viewed at 1024&times;768 resolution.</div>
         </footer>
-    </main>
+
+    </div>
 </body>
 </html>
